@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 72" role="img" aria-labelledby="title">
+  <title>复旦大学</title>
+  <defs>
+    <linearGradient id="fd-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5974ff"/>
+      <stop offset="100%" stop-color="#3ea9ff"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <g transform="translate(4 8)">
+      <circle cx="28" cy="28" r="26" stroke="url(#fd-ring)" stroke-width="2.4"/>
+      <circle cx="28" cy="28" r="19" stroke="#a6d0ff" stroke-width="1.2" opacity=".8"/>
+      <text x="28" y="25" text-anchor="middle" font-size="10" font-weight="700" fill="#27448f" font-family="'Microsoft YaHei', Arial, sans-serif">复旦</text>
+      <text x="28" y="37" text-anchor="middle" font-size="8" fill="#7791b7" font-family="Arial, sans-serif">1905</text>
+    </g>
+    <text x="72" y="28" font-size="18" font-weight="700" fill="#26364f" font-family="'Microsoft YaHei', Arial, sans-serif">复旦大学</text>
+    <text x="72" y="47" font-size="10" letter-spacing=".08em" fill="#7d93b5" font-family="Arial, sans-serif">FUDAN UNIVERSITY</text>
+  </g>
+</svg>

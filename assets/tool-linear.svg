@@ -1,0 +1,36 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="la-surface-gradient-vue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#165dff;stop-opacity:0.3;" />
+      <stop offset="100%" style="stop-color:#165dff;stop-opacity:0.1;" />
+    </linearGradient>
+    <linearGradient id="la-vector-gradient-vue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff7d00;" />
+      <stop offset="100%" style="stop-color:#ffffff;" />
+    </linearGradient>
+  </defs>
+  <g stroke="#165dff" stroke-width="1.5" stroke-linecap="round">
+    <line x1="60" y1="85" x2="60" y2="25" />
+    <polygon points="60,20 56,28 64,28" fill="#165dff" />
+    <line x1="60" y1="85" x2="100" y2="100" />
+    <polygon points="103,101 95,104 97,96" fill="#165dff" />
+    <line x1="60" y1="85" x2="20" y2="100" />
+    <polygon points="17,101 23,96 25,104" fill="#165dff" />
+  </g>
+  <g>
+    <line x1="60" y1="85" x2="85" y2="50" stroke="url(#la-vector-gradient-vue)" stroke-width="2.5" stroke-linecap="round" />
+    <circle cx="85" cy="50" r="3" fill="#ff7d00" />
+    <line x1="60" y1="85" x2="35" y2="55" stroke="#36cfc9" stroke-width="2" stroke-linecap="round" />
+    <circle cx="35" cy="55" r="2.5" fill="#36cfc9" />
+  </g>
+  <g>
+    <path d="M60,85 L75,60 L90,75 L75,100 Z" fill="url(#la-surface-gradient-vue)" stroke="#165dff" stroke-width="1" stroke-dasharray="3,2" />
+  </g>
+  <g stroke="#94a3b8" stroke-width="0.5" opacity="0.3">
+    <line x1="40" y1="92" x2="80" y2="77" />
+    <line x1="50" y1="97" x2="70" y2="72" />
+  </g>
+  <text x="62" y="18" font-size="8" fill="#94a3b8">z</text>
+  <text x="104" y="105" font-size="8" fill="#94a3b8">x</text>
+  <text x="10" y="105" font-size="8" fill="#94a3b8">y</text>
+</svg>
